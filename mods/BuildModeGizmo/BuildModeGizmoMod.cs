@@ -11,6 +11,7 @@ public sealed class BuildModeGizmoMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         if (OriginalFolder.Find(context) is { } original) context.AddTranslations("build_mode_gizmo", original);
 
         var settings = new GizmoSettings();

@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Reopen construction gizmo"
+msgstr "Открытие строительного Gizmo"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Turns the whole plugin on or off."
+msgstr "Выключает или включает весь плагин."
+
+msgid "Show site materials"
+msgstr "Показывать материалы стройки"
+
+msgid "Display remaining material units. Hover the total for delivered and required quantities."
+msgstr "Отображение оставшихся материальных единиц. Зависит от общего количества поставленных и требуемых количеств."
+
+msgid "Construction sites"
+msgstr "Строительные площадки"
+
+msgid "Arrows on your construction site"
+msgstr "Стрелы на вашей строительной площадке"
+
+msgid "Select your building that is not built yet: move arrows appear on it. Drag an arrow to "
+msgstr "Выберите здание, которое еще не построено: на нем появляются стрелки движения. Перетащите стрелу на "
+
+msgid "shift it, the window button switches to rotation. Close the window to hide them."
+msgstr "Сдвиньте его, кнопка окна переключается на вращение. Закройте окно, чтобы спрятать их."
+
+msgid "Settle on the ground after a move"
+msgstr "Поселиться на земле после переезда"
+
+msgid "When the arrow is released, the building is rebuilt where it now stands, and the game "
+msgstr "Когда стрелка выпущена, здание перестраивается там, где оно сейчас стоит, и игра "
+
+msgid "puts it on the ground. Off - it stays at the height you raised it to."
+msgstr "Положите его на землю. Выключен - он остается на высоте, на которой вы его подняли."
+
+msgid "Yaw"
+msgstr "Ясно"
+
+msgid "Move"
+msgstr "Двигаться"
+
+msgid "Rotate"
+msgstr "вращать"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Reset"
+msgstr "Сбросить"
+
+msgid "Move arrows"
+msgstr "Двигай стрелами"
+
+msgid "Materials remaining"
+msgstr "Осталось материалов"
